@@ -44,12 +44,12 @@
 
 ## 交付物
 
-完整问诊会给出：
+默认交付文字诊断报告，包含原问题、真正问题、已确认事实、未验证假设、关键变量和新问题。你确认新问题后，问诊会给出一个最小、可验证的现实实验。
 
-1. 固定文字诊断报告：原问题、真正问题、已确认事实、未验证假设、关键变量、新问题。
-2. 竖版 A4「核心诊断」图片：用于打印和复看，只呈现事实与明确标记的假设。
-3. 在用户确认新问题后，给出一个最小、可验证的现实实验。
-4. 竖版 A4「验证处方」图片：呈现实验的触发条件、最小动作、记录项，以及支持或推翻假设的结果。
+需要打印时，可以要求生成其中一张或两张竖版 A4 图片。
+
+- **核心诊断**在文字报告完成后可生成，呈现已确认事实和明确标注的假设。
+- **验证处方**在你确认问题、实验方案完成后可生成，呈现实验的最小动作、记录项和结果判断。
 
 图片报告必须使用本次问诊证据，不添加未经验证的动机、病因或人格判断。
 
@@ -69,3 +69,24 @@ life-blocker-diagnosis/
 ## 隐私
 
 本仓库只包含通用方法、匿名化示例与配置文件；不包含个人对话原文、身份信息、本机路径或任何私人案例资料。
+
+## English
+
+### Get Unstuck — Turn a Recurring Block into a Testable Question
+
+If you keep putting off a task or getting stuck at the same step, this skill helps you figure out what to test. It asks up to six Socratic questions, one at a time, to compare a recent setback with a time you made progress. You get a concise written report that separates observations from hypotheses. Once you confirm the question, it proposes one small real-world experiment.
+
+**Example input**
+
+> I keep putting off my newsletter draft. Last Friday I spent my writing hour tweaking the layout and ended the session without a draft. The week before, I finished a draft of the same target length in an hour after promising a colleague they could read it.
+
+**Example text report after follow-up questions**
+
+- **Original concern** — I keep putting off newsletter drafts.
+- **Refined problem** — I switched to layout work during a planned writing session, though I have finished a comparable draft on time.
+- **Observations** — Both drafts had a one-hour writing slot and the same length target. Only the earlier draft had a reader expecting it.
+- **Unverified hypothesis** — Telling a colleague they can read the draft may make on-time completion more likely. Similar completion rates with and without that commitment would weaken the hypothesis.
+- **Key variable** — Whether I commit to sharing the draft before I start writing.
+- **Question to test** — With the same writing time, scope and deadline, am I more likely to finish if I tell a colleague they can read the draft?
+
+> Is this the question you want to test?
